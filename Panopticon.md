@@ -1,0 +1,1 @@
+Tl;dr: Your education job, and life are not a panopticon. you have choice. You have agency. You have time. 
